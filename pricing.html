@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pricing — Reeves Auto Detail | Auburn WA Auto Detailing Packages</title>
+  <meta name="description" content="Transparent pricing on detailing packages for Auburn WA. Basic, Signature, and Flawless tiers for sedans and SUVs/trucks. Ceramic coating & paint correction available."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background":               "#121212",
+            "surface":                  "#121212",
+            "surface-container":        "#1E1E1E",
+            "surface-container-low":    "#181818",
+            "surface-container-high":   "#252525",
+            "surface-container-highest":"#303030",
+            "surface-container-lowest": "#0a0a0a",
+            "surface-variant":          "#252525",
+            "on-surface":               "#E0E2ED",
+            "on-surface-variant":       "#C1C6D7",
+            "outline":                  "#555B6E",
+            "outline-variant":          "#2A2A2A",
+            "primary":                  "#007BFF",
+            "primary-container":        "#1e88e5",
+            "on-primary":               "#ffffff",
+            "secondary":                "#D4AF37",
+            "secondary-fixed":          "#FFE57F",
+            "secondary-container":      "#b8960c",
+            "on-secondary":             "#1a1400",
+            "tertiary":                 "#ffb695",
+          },
+          borderRadius: {
+            "DEFAULT":"0rem","sm":"0rem","md":"0rem","lg":"0rem",
+            "xl":"0rem","2xl":"0rem","3xl":"0rem","full":"9999px"
+          },
+          fontFamily: {
+            "headline-xl":["Montserrat","sans-serif"],
+            "headline-md":["Montserrat","sans-serif"],
+            "display-lg": ["Montserrat","sans-serif"],
+            "cta-text":   ["Montserrat","sans-serif"],
+            "body-lg":    ["Inter","sans-serif"],
+            "body-md":    ["Inter","sans-serif"],
+            "label-bold": ["Inter","sans-serif"],
+          },
+          fontSize: {
+            "display-lg": ["clamp(38px,6vw,64px)",  {lineHeight:"1.1",letterSpacing:"-0.02em",fontWeight:"800"}],
+            "headline-xl":["clamp(28px,4.5vw,48px)",{lineHeight:"1.2",letterSpacing:"-0.01em",fontWeight:"700"}],
+            "headline-md":["clamp(22px,3vw,32px)",  {lineHeight:"1.2",letterSpacing:"0",fontWeight:"700"}],
+            "body-lg":    ["18px",{lineHeight:"1.6",fontWeight:"400"}],
+            "body-md":    ["16px",{lineHeight:"1.6",fontWeight:"400"}],
+            "label-bold": ["14px",{lineHeight:"1",letterSpacing:"0.05em",fontWeight:"600"}],
+            "cta-text":   ["16px",{lineHeight:"1",letterSpacing:"0.02em",fontWeight:"700"}],
+          },
+          spacing: {
+            "unit":"8px","gutter":"24px","margin-mobile":"16px",
+            "margin-desktop":"48px","section-padding":"96px","container-max":"1280px"
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden">
+
+<!-- Mobile tap-to-call -->
+<a id="mobile-call-bar" href="tel:2069496222"
+   class="fixed top-0 left-0 right-0 z-[70] bg-primary text-white items-center justify-center gap-2 py-2 font-label-bold text-label-bold">
+  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">call</span>
+  Tap to Call — (206) 949-6222
+</a>
+
+<!-- Promo Banner -->
+<div id="promo-banner"
+     class="w-full bg-primary text-white py-2 text-center font-label-bold text-label-bold z-[60] relative flex items-center justify-center gap-3"
+     style="margin-top:36px;">
+  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">local_offer</span>
+  First-time customer? Mention this site for <strong>10% off</strong> any service.
+  <button id="promo-banner-close" aria-label="Close promo"
+          class="absolute right-4 top-1/2 -translate-y-1/2 opacity-70 hover:opacity-100 transition-opacity">
+    <span class="material-symbols-outlined text-[18px]">close</span>
+  </button>
+</div>
+
+<!-- Sticky Nav -->
+<header id="main-header"
+        class="fixed top-[68px] left-0 right-0 z-50 h-[72px] bg-background/90 backdrop-blur-[20px] border-b border-outline-variant transition-all duration-300">
+  <div class="flex justify-between items-center px-6 md:px-12 max-w-[1280px] mx-auto h-full">
+    <a href="index.html" class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface hover:text-primary transition-colors">
+      REEVES AUTO DETAIL
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html"    class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Home</a>
+      <a href="index.html#services" class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Services</a>
+      <a href="index.html#gallery"  class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Gallery</a>
+      <a href="pricing.html"  class="text-primary border-b-2 border-primary pb-0.5 font-cta-text text-cta-text">Pricing</a>
+    </nav>
+    <a href="booking.html"
+       class="hidden md:inline-flex items-center gap-2 bg-primary text-white font-cta-text text-cta-text px-6 py-3 gloss-effect btn-shimmer btn-pulse hover:brightness-110 transition-all duration-300">
+      Book Now
+      <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+    </a>
+    <button id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false"
+            class="md:hidden text-on-surface p-1">
+      <span class="material-symbols-outlined text-[30px]">menu</span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-overlay" class="hidden"></div>
+<div id="mobile-menu" role="dialog" aria-label="Navigation">
+  <div class="flex justify-between items-center mb-8">
+    <span class="font-headline-md text-headline-md font-bold text-on-surface">REEVES</span>
+    <button id="mobile-menu-close" aria-label="Close menu" class="text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-[28px]">close</span>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-1">
+    <a href="index.html"   class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Home</a>
+    <a href="index.html#services" class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Services</a>
+    <a href="index.html#gallery"  class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Gallery</a>
+    <a href="pricing.html" class="text-primary font-cta-text text-cta-text py-3 border-b border-outline-variant">Pricing</a>
+  </nav>
+  <div class="mt-auto pt-8 flex flex-col gap-3">
+    <a href="booking.html" class="flex items-center justify-center gap-2 bg-primary text-white font-cta-text text-cta-text px-6 py-4 gloss-effect btn-shimmer">Book Now</a>
+    <a href="tel:2069496222" class="flex items-center justify-center gap-2 border-2 border-outline-variant text-on-surface font-cta-text text-cta-text px-6 py-4 hover:border-primary transition-colors">
+      <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">call</span>
+      (206) 949-6222
+    </a>
+  </div>
+</div>
+
+<!-- ═══ MAIN ════════════════════════════════════════════════════ -->
+<main style="padding-top: 140px; padding-bottom: 96px;">
+
+  <!-- Hero -->
+  <section class="px-6 md:px-12 max-w-[1280px] mx-auto text-center mb-16 fade-in-up">
+    <h1 class="font-display-lg text-display-lg text-on-surface mb-6">
+      Transparent Pricing.<br/>
+      <span class="text-primary">Premium Results.</span>
+    </h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+      Choose the right package for your vehicle. Every tier is performed by Reeves personally — no upselling, no hidden fees.
+    </p>
+  </section>
+
+  <!-- Pricing Cards -->
+  <section class="px-6 md:px-12 max-w-[1280px] mx-auto mb-20">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+
+      <!-- Basic Tier -->
+      <div class="bg-surface-container border border-outline-variant p-8 flex flex-col fade-in-up hover:border-outline transition-colors duration-300">
+        <div class="mb-6 pb-6 border-b border-outline-variant">
+          <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Basic Refresh</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant">Essential care to keep your vehicle looking its best between deeper details.</p>
+        </div>
+        <!-- Pricing -->
+        <div class="mb-8 space-y-4">
+          <div class="flex justify-between items-center">
+            <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">Cars &amp; Sedans</span>
+            <span class="font-headline-md text-headline-md text-on-surface">$120</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">SUVs &amp; Trucks</span>
+            <span class="font-headline-md text-headline-md text-on-surface">$150</span>
+          </div>
+        </div>
+        <!-- Features -->
+        <ul class="space-y-3 mb-8 flex-grow">
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Exterior Hand Wash &amp; Dry</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Wheel &amp; Tire Cleaning</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Interior Vacuum (Seats &amp; Mats)</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Window Cleaning (Inside &amp; Out)</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Tire Dressing</span>
+          </li>
+        </ul>
+        <a href="booking.html?service=Basic+Refresh"
+           class="block w-full text-center py-4 border-2 border-primary text-primary font-cta-text text-cta-text hover:bg-primary hover:text-white transition-all duration-300">
+          Select Package
+        </a>
+      </div>
+
+      <!-- Standard Tier (Most Popular) -->
+      <div class="bg-surface-container-high border-2 border-primary p-8 flex flex-col relative fade-in-up delay-1"
+           style="box-shadow: 0 0 40px rgba(0,123,255,.18);">
+        <!-- Badge -->
+        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white font-label-bold text-label-bold px-5 py-1.5 uppercase tracking-widest">
+          Most Popular
+        </div>
+        <div class="mb-6 pb-6 border-b border-outline-variant mt-3">
+          <h2 class="font-headline-md text-headline-md text-primary mb-2">Signature Detail</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant">Comprehensive interior and exterior restoration for a true showroom finish.</p>
+        </div>
+        <!-- Pricing -->
+        <div class="mb-8 space-y-4">
+          <div class="flex justify-between items-center">
+            <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">Cars &amp; Sedans</span>
+            <span class="font-headline-md text-headline-md text-on-surface">$250</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">SUVs &amp; Trucks</span>
+            <span class="font-headline-md text-headline-md text-on-surface">$300</span>
+          </div>
+        </div>
+        <!-- Features -->
+        <ul class="space-y-3 mb-8 flex-grow">
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Everything in Basic Refresh</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Clay Bar Treatment &amp; Iron Decontamination</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Premium Synthetic Sealant (6-month protection)</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Deep Carpet &amp; Seat Extraction</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Leather Cleaning &amp; Conditioning</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-primary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Door Jamb Wipe-Down</span>
+          </li>
+        </ul>
+        <a href="booking.html?service=Signature+Detail"
+           class="block w-full text-center py-4 bg-primary text-white font-cta-text text-cta-text gloss-effect btn-shimmer hover:brightness-110 transition-all duration-300"
+           style="box-shadow: 0 4px 14px rgba(0,123,255,.35);">
+          Select Package
+        </a>
+      </div>
+
+      <!-- Premium Tier -->
+      <div class="bg-surface-container border border-secondary/40 p-8 flex flex-col fade-in-up delay-2 hover:border-secondary transition-colors duration-300">
+        <div class="mb-6 pb-6 border-b border-outline-variant">
+          <h2 class="font-headline-md text-headline-md text-secondary mb-2">Flawless Finish</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant">The ultimate package — paint correction, ceramic prep, and engine bay for maximum protection and gloss.</p>
+        </div>
+        <!-- Pricing -->
+        <div class="mb-8 space-y-4">
+          <div class="flex justify-between items-center">
+            <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">Cars &amp; Sedans</span>
+            <span class="font-headline-md text-headline-md text-on-surface">$450</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest">SUVs &amp; Trucks</span>
+            <span class="font-headline-md text-headline-md text-on-surface">$550</span>
+          </div>
+        </div>
+        <!-- Features -->
+        <ul class="space-y-3 mb-8 flex-grow">
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-secondary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Everything in Signature Detail</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-secondary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Single-Stage Paint Correction (removes 60–70% of swirls)</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-secondary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">1-Year Entry-Level Ceramic Coating</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-secondary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Engine Bay Cleaning &amp; Dressing</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="material-symbols-outlined text-secondary mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+            <span class="font-body-md text-body-md text-on-surface">Headlight Restoration</span>
+          </li>
+        </ul>
+        <a href="booking.html?service=Flawless+Finish"
+           class="block w-full text-center py-4 border-2 border-secondary text-secondary font-cta-text text-cta-text hover:bg-secondary hover:text-on-secondary transition-all duration-300">
+          Select Package
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Add-ons & Standalone -->
+  <section class="px-6 md:px-12 max-w-[1280px] mx-auto mb-20 fade-in-up">
+    <h2 class="font-headline-xl text-headline-xl text-on-surface mb-8 text-center">Standalone &amp; Add-On Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-surface-container border border-outline-variant p-6 text-center hover:border-primary transition-colors duration-300">
+        <span class="material-symbols-outlined text-primary text-[36px] mb-3 block" style="font-variation-settings:'FILL' 1;">auto_fix_high</span>
+        <div class="font-headline-md text-headline-md text-on-surface mb-1">Paint Correction</div>
+        <div class="font-label-bold text-label-bold text-secondary mb-3">From $350</div>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Multi-stage machine polish &amp; swirl removal.</p>
+      </div>
+      <div class="bg-surface-container border border-outline-variant p-6 text-center hover:border-primary transition-colors duration-300">
+        <span class="material-symbols-outlined text-primary text-[36px] mb-3 block" style="font-variation-settings:'FILL' 1;">water_drop</span>
+        <div class="font-headline-md text-headline-md text-on-surface mb-1">Ceramic Coating</div>
+        <div class="font-label-bold text-label-bold text-secondary mb-3">From $600</div>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">1–5 year professional-grade nano-ceramic protection.</p>
+      </div>
+      <div class="bg-surface-container border border-outline-variant p-6 text-center hover:border-primary transition-colors duration-300">
+        <span class="material-symbols-outlined text-primary text-[36px] mb-3 block" style="font-variation-settings:'FILL' 1;">settings</span>
+        <div class="font-headline-md text-headline-md text-on-surface mb-1">Engine Bay Clean</div>
+        <div class="font-label-bold text-label-bold text-secondary mb-3">From $75</div>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Safe degreasing and detailing of the engine bay.</p>
+      </div>
+      <div class="bg-surface-container border border-outline-variant p-6 text-center hover:border-primary transition-colors duration-300">
+        <span class="material-symbols-outlined text-primary text-[36px] mb-3 block" style="font-variation-settings:'FILL' 1;">light_mode</span>
+        <div class="font-headline-md text-headline-md text-on-surface mb-1">Headlight Restore</div>
+        <div class="font-label-bold text-label-bold text-secondary mb-3">From $50</div>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Polished and sealed for clarity and UV protection.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Quote CTA -->
+  <section class="px-6 md:px-12 max-w-[1280px] mx-auto fade-in-up">
+    <div class="bg-surface-container border border-outline-variant p-10 text-center">
+      <span class="material-symbols-outlined text-secondary text-[48px] mb-4 block" style="font-variation-settings:'FILL' 1;">question_answer</span>
+      <h2 class="font-headline-md text-headline-md text-on-surface mb-3">Not Sure Which Package?</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto mb-6">
+        Call or text Reeves directly and describe your vehicle's condition. He'll recommend the right service and give you an honest quote — no pressure.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="tel:2069496222"
+           class="inline-flex items-center gap-2 bg-primary text-white font-cta-text text-cta-text px-8 py-4 gloss-effect btn-shimmer hover:brightness-110 transition-all">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">call</span>
+          Call (206) 949-6222
+        </a>
+        <a href="booking.html"
+           class="inline-flex items-center gap-2 border-2 border-outline-variant text-on-surface font-cta-text text-cta-text px-8 py-4 hover:border-primary transition-colors">
+          Send a Message
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant py-16 px-6 md:px-12">
+  <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="font-headline-md text-headline-md font-bold text-on-surface mb-3">REEVES AUTO DETAIL</div>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-4 max-w-xs">Auburn's premier owner-operated detailing shop.</p>
+      <div class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">location_on</span>
+          6012 Elizabeth Ave SE, Auburn WA 98092
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">call</span>
+          <a href="tel:2069496222" class="hover:text-primary transition-colors">(206) 949-6222</a>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">mail</span>
+          <a href="mailto:reevesautodetail@gmail.com" class="hover:text-primary transition-colors">reevesautodetail@gmail.com</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-label-bold text-label-bold text-on-surface mb-4 uppercase tracking-widest">Services</h4>
+      <ul class="space-y-2">
+        <li><a href="pricing.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Detailing Packages</a></li>
+        <li><a href="pricing.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Ceramic Coating</a></li>
+        <li><a href="pricing.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Paint Correction</a></li>
+        <li><a href="booking.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-label-bold text-label-bold text-on-surface mb-4 uppercase tracking-widest">Company</h4>
+      <ul class="space-y-2">
+        <li><a href="booking.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Contact Us</a></li>
+        <li><a href="index.html#about" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">About Reeves</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-divider mt-10 mb-6"></div>
+  <div class="max-w-[1280px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
+    <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+      © <span class="copyright-year">2026</span> Reeves Auto Detail. Licensed &amp; Insured. Auburn, WA.
+    </p>
+  </div>
+</footer>
+
+<!-- Promo Popup -->
+<div class="promo-popup fixed bottom-6 right-6 z-40 bg-surface-container-high border border-outline-variant border-l-2 border-l-secondary p-5 shadow-2xl max-w-[300px] md:flex flex-col gap-3 hidden">
+  <button class="promo-popup-close absolute top-2 right-2 text-on-surface-variant hover:text-on-surface transition-colors" aria-label="Close offer">
+    <span class="material-symbols-outlined text-[18px]">close</span>
+  </button>
+  <div class="flex items-center gap-3">
+    <span class="material-symbols-outlined text-secondary text-[24px]" style="font-variation-settings:'FILL' 1;">local_offer</span>
+    <h4 class="font-cta-text text-cta-text text-on-surface">10% Off First Detail</h4>
+  </div>
+  <p class="font-body-md text-body-md text-on-surface-variant text-sm">New clients get 10% off any service. Mention this site when booking.</p>
+  <a href="booking.html" class="block text-center bg-primary text-white font-cta-text text-cta-text py-2.5 px-4 gloss-effect btn-shimmer hover:brightness-110 transition-all text-sm">Book Now</a>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book an Appointment — Reeves Auto Detail | Auburn WA</title>
+  <meta name="description" content="Book auto detailing, ceramic coating, or paint correction with Reeves Auto Detail in Auburn, WA. Call (206) 949-6222 or fill out the form online."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background":               "#121212",
+            "surface":                  "#121212",
+            "surface-container":        "#1E1E1E",
+            "surface-container-low":    "#181818",
+            "surface-container-high":   "#252525",
+            "surface-container-highest":"#303030",
+            "surface-container-lowest": "#0a0a0a",
+            "surface-variant":          "#252525",
+            "on-surface":               "#E0E2ED",
+            "on-surface-variant":       "#C1C6D7",
+            "outline":                  "#555B6E",
+            "outline-variant":          "#2A2A2A",
+            "primary":                  "#007BFF",
+            "primary-container":        "#1e88e5",
+            "on-primary":               "#ffffff",
+            "secondary":                "#D4AF37",
+            "secondary-fixed":          "#FFE57F",
+            "secondary-container":      "#b8960c",
+            "on-secondary":             "#1a1400",
+            "tertiary":                 "#ffb695",
+          },
+          borderRadius: {
+            "DEFAULT":"0rem","sm":"0rem","md":"0rem","lg":"0rem",
+            "xl":"0rem","2xl":"0rem","3xl":"0rem","full":"9999px"
+          },
+          fontFamily: {
+            "headline-xl":["Montserrat","sans-serif"],
+            "headline-md":["Montserrat","sans-serif"],
+            "display-lg": ["Montserrat","sans-serif"],
+            "cta-text":   ["Montserrat","sans-serif"],
+            "body-lg":    ["Inter","sans-serif"],
+            "body-md":    ["Inter","sans-serif"],
+            "label-bold": ["Inter","sans-serif"],
+          },
+          fontSize: {
+            "display-lg": ["clamp(38px,6vw,64px)",  {lineHeight:"1.1",letterSpacing:"-0.02em",fontWeight:"800"}],
+            "headline-xl":["clamp(28px,4.5vw,48px)",{lineHeight:"1.2",letterSpacing:"-0.01em",fontWeight:"700"}],
+            "headline-md":["clamp(22px,3vw,32px)",  {lineHeight:"1.2",letterSpacing:"0",fontWeight:"700"}],
+            "body-lg":    ["18px",{lineHeight:"1.6",fontWeight:"400"}],
+            "body-md":    ["16px",{lineHeight:"1.6",fontWeight:"400"}],
+            "label-bold": ["14px",{lineHeight:"1",letterSpacing:"0.05em",fontWeight:"600"}],
+            "cta-text":   ["16px",{lineHeight:"1",letterSpacing:"0.02em",fontWeight:"700"}],
+          },
+          spacing: {
+            "unit":"8px","gutter":"24px","margin-mobile":"16px",
+            "margin-desktop":"48px","section-padding":"96px","container-max":"1280px"
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <style>
+    /* Override Tailwind Forms base for our dark inputs */
+    input, select, textarea {
+      background-color: transparent !important;
+      color: #E0E2ED !important;
+    }
+    input::placeholder, textarea::placeholder { color: #555B6E; }
+    select option { background: #1E1E1E; color: #E0E2ED; }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden">
+
+<!-- Mobile tap-to-call -->
+<a id="mobile-call-bar" href="tel:2069496222"
+   class="fixed top-0 left-0 right-0 z-[70] bg-primary text-white items-center justify-center gap-2 py-2 font-label-bold text-label-bold">
+  <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">call</span>
+  Tap to Call — (206) 949-6222
+</a>
+
+<!-- Promo Banner -->
+<div id="promo-banner"
+     class="w-full bg-primary text-white py-2 text-center font-label-bold text-label-bold z-[60] relative flex items-center justify-center gap-3"
+     style="margin-top:36px;">
+  <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">local_offer</span>
+  First-time customer? Mention this site for <strong>10% off</strong> any service.
+  <button id="promo-banner-close" aria-label="Close promo"
+          class="absolute right-4 top-1/2 -translate-y-1/2 opacity-70 hover:opacity-100 transition-opacity">
+    <span class="material-symbols-outlined text-[18px]">close</span>
+  </button>
+</div>
+
+<!-- Sticky Nav -->
+<header id="main-header"
+        class="fixed top-[68px] left-0 right-0 z-50 h-[72px] bg-background/90 backdrop-blur-[20px] border-b border-outline-variant transition-all duration-300">
+  <div class="flex justify-between items-center px-6 md:px-12 max-w-[1280px] mx-auto h-full">
+    <a href="index.html" class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface hover:text-primary transition-colors">
+      REEVES AUTO DETAIL
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html"    class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Home</a>
+      <a href="index.html#services" class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Services</a>
+      <a href="index.html#gallery"  class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Gallery</a>
+      <a href="pricing.html"  class="text-on-surface-variant font-cta-text text-cta-text hover:text-primary transition-colors">Pricing</a>
+    </nav>
+    <a href="booking.html"
+       class="hidden md:inline-flex items-center gap-2 bg-primary text-white font-cta-text text-cta-text px-6 py-3 gloss-effect btn-shimmer btn-pulse hover:brightness-110 transition-all duration-300">
+      Book Now
+      <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+    </a>
+    <button id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false"
+            class="md:hidden text-on-surface p-1">
+      <span class="material-symbols-outlined text-[30px]">menu</span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mobile-overlay" class="hidden"></div>
+<div id="mobile-menu" role="dialog" aria-label="Navigation">
+  <div class="flex justify-between items-center mb-8">
+    <span class="font-headline-md text-headline-md font-bold text-on-surface">REEVES</span>
+    <button id="mobile-menu-close" aria-label="Close menu" class="text-on-surface-variant hover:text-on-surface">
+      <span class="material-symbols-outlined text-[28px]">close</span>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-1">
+    <a href="index.html"   class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Home</a>
+    <a href="index.html#services" class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Services</a>
+    <a href="index.html#gallery"  class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Gallery</a>
+    <a href="pricing.html" class="text-on-surface-variant font-cta-text text-cta-text py-3 border-b border-outline-variant hover:text-on-surface">Pricing</a>
+  </nav>
+  <div class="mt-auto pt-8 flex flex-col gap-3">
+    <a href="booking.html" class="flex items-center justify-center gap-2 bg-primary text-white font-cta-text text-cta-text px-6 py-4 gloss-effect btn-shimmer">Book Now</a>
+    <a href="tel:2069496222" class="flex items-center justify-center gap-2 border-2 border-outline-variant text-on-surface font-cta-text text-cta-text px-6 py-4 hover:border-primary transition-colors">
+      <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">call</span>
+      (206) 949-6222
+    </a>
+  </div>
+</div>
+
+<!-- ═══ MAIN ════════════════════════════════════════════════════ -->
+<main class="max-w-[1280px] mx-auto px-6 md:px-12" style="padding-top:140px; padding-bottom:96px;">
+
+  <!-- Page header -->
+  <div class="mb-12 fade-in-up">
+    <h1 class="font-display-lg text-display-lg text-on-surface mb-4">Schedule Service</h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+      Fill out the form below and Reeves will be in touch within 24 hours to confirm your appointment. Rather talk? Call or text directly at
+      <a href="tel:2069496222" class="text-primary hover:underline">(206) 949-6222</a>.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+    <!-- ── Booking Form ──────────────────────────────── -->
+    <div class="lg:col-span-7">
+      <div class="bg-surface-container border border-outline-variant relative overflow-hidden">
+        <!-- Accent top bar -->
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary via-secondary to-primary"></div>
+
+        <!-- Form -->
+        <form id="booking-form" class="p-8 space-y-7" novalidate>
+          <!-- Name + Phone -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-1.5">
+              <label class="font-label-bold text-label-bold text-on-surface-variant" for="name">
+                Full Name <span class="text-red-400">*</span>
+              </label>
+              <input id="name" name="name" type="text" placeholder="John Doe" required
+                     class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all"/>
+            </div>
+            <div class="space-y-1.5">
+              <label class="font-label-bold text-label-bold text-on-surface-variant" for="phone">
+                Phone Number <span class="text-red-400">*</span>
+              </label>
+              <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" required
+                     class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all"/>
+            </div>
+          </div>
+
+          <!-- Email + Vehicle -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-1.5">
+              <label class="font-label-bold text-label-bold text-on-surface-variant" for="email">
+                Email Address <span class="text-red-400">*</span>
+              </label>
+              <input id="email" name="email" type="email" placeholder="john@example.com" required
+                     class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all"/>
+            </div>
+            <div class="space-y-1.5">
+              <label class="font-label-bold text-label-bold text-on-surface-variant" for="vehicle">
+                Vehicle (Year / Make / Model)
+              </label>
+              <input id="vehicle" name="vehicle" type="text" placeholder="2021 Ford F-150"
+                     class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all"/>
+            </div>
+          </div>
+
+          <!-- Service + Date -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-1.5">
+              <label class="font-label-bold text-label-bold text-on-surface-variant" for="service">
+                Service Needed <span class="text-red-400">*</span>
+              </label>
+              <select id="service" name="service" required
+                      class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all appearance-none cursor-pointer">
+                <option value="" disabled selected>Select a service…</option>
+                <option value="Basic Refresh">Basic Refresh (Sedan $120 / SUV $150)</option>
+                <option value="Signature Detail">Signature Detail (Sedan $250 / SUV $300)</option>
+                <option value="Flawless Finish">Flawless Finish (Sedan $450 / SUV $550)</option>
+                <option value="Ceramic Coating">Ceramic Coating (From $600)</option>
+                <option value="Paint Correction">Paint Correction (From $350)</option>
+                <option value="Engine Bay Clean">Engine Bay Clean (From $75)</option>
+                <option value="Not Sure / Custom Quote">Not Sure — Need a Custom Quote</option>
+              </select>
+            </div>
+            <div class="space-y-1.5">
+              <label class="font-label-bold text-label-bold text-on-surface-variant" for="date">
+                Preferred Date
+              </label>
+              <input id="date" name="date" type="date"
+                     class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all"
+                     style="color-scheme: dark;"/>
+            </div>
+          </div>
+
+          <!-- Notes -->
+          <div class="space-y-1.5">
+            <label class="font-label-bold text-label-bold text-on-surface-variant" for="notes">
+              Additional Notes
+            </label>
+            <textarea id="notes" name="notes" rows="3"
+                      placeholder="Any specific areas of concern? Pet hair, stains, swirl marks, etc."
+                      class="w-full bg-transparent border-0 border-b border-outline-variant px-0 py-3 text-on-surface font-body-md focus:ring-0 input-glow transition-all resize-none"></textarea>
+          </div>
+
+          <!-- Promo reminder -->
+          <div class="flex items-center gap-3 bg-primary/10 border border-primary/30 px-4 py-3">
+            <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings:'FILL' 1;">local_offer</span>
+            <p class="font-label-bold text-label-bold text-on-surface-variant text-sm">
+              First-time customer? You're getting <span class="text-primary">10% off</span> — just mention this site when confirming.
+            </p>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit"
+                  class="w-full sm:w-auto flex items-center justify-center gap-2 bg-primary text-white font-cta-text text-cta-text px-10 py-4 gloss-effect btn-shimmer hover:brightness-110 transition-all duration-300">
+            Send Appointment Request
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings:'FILL' 1;">arrow_forward</span>
+          </button>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+            Submitting opens your email app pre-filled with your details. Reeves will reply to confirm.
+          </p>
+        </form>
+
+        <!-- Success State (hidden until form submitted) -->
+        <div id="booking-success" class="hidden p-12 text-center">
+          <span class="material-symbols-outlined text-primary text-[64px] mb-4 block" style="font-variation-settings:'FILL' 1;">check_circle</span>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-3">You're All Set!</h3>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+            Your email app has been pre-filled with your request. Send it and Reeves will confirm your appointment within 24 hours.
+          </p>
+          <a href="index.html" class="inline-flex items-center gap-2 text-primary font-cta-text text-cta-text hover:underline">
+            ← Back to Home
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Contact Sidebar ───────────────────────────── -->
+    <div class="lg:col-span-5 space-y-6">
+
+      <!-- Contact Info -->
+      <div class="bg-surface-container border border-outline-variant p-8 fade-in-up">
+        <h3 class="font-headline-md text-headline-md text-on-surface mb-6">Contact Reeves Directly</h3>
+        <div class="space-y-2">
+
+          <!-- Phone -->
+          <a href="tel:2069496222"
+             class="group flex items-center gap-4 p-4 -mx-4 hover:bg-surface-container-high transition-colors">
+            <div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">call</span>
+            </div>
+            <div>
+              <div class="font-label-bold text-label-bold text-on-surface-variant">Phone / Text</div>
+              <div class="font-body-lg text-body-lg text-on-surface group-hover:text-primary transition-colors">(206) 949-6222</div>
+            </div>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:reevesautodetail@gmail.com"
+             class="group flex items-center gap-4 p-4 -mx-4 hover:bg-surface-container-high transition-colors">
+            <div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">mail</span>
+            </div>
+            <div>
+              <div class="font-label-bold text-label-bold text-on-surface-variant">Email</div>
+              <div class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">reevesautodetail@gmail.com</div>
+            </div>
+          </a>
+
+          <!-- Address -->
+          <div class="flex items-start gap-4 p-4 -mx-4">
+            <div class="w-12 h-12 bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">location_on</span>
+            </div>
+            <div>
+              <div class="font-label-bold text-label-bold text-on-surface-variant">Location</div>
+              <div class="font-body-md text-body-md text-on-surface leading-relaxed">6012 Elizabeth Ave SE<br/>Auburn, WA 98092</div>
+              <a href="https://maps.google.com/?q=6012+Elizabeth+Ave+SE,Auburn+WA+98092"
+                 target="_blank" rel="noopener"
+                 class="font-label-bold text-label-bold text-primary hover:underline mt-1 inline-block text-sm">
+                Get Directions →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hours note -->
+        <div class="mt-6 pt-6 border-t border-outline-variant">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings:'FILL' 1;">schedule</span>
+            <span class="font-label-bold text-label-bold text-on-surface">Hours &amp; Availability</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Mon – Sat: By appointment<br/>
+            Sun: Closed<br/>
+            <span class="text-primary">Call or text for same-week availability.</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Map embed -->
+      <div class="bg-surface-container border border-outline-variant overflow-hidden fade-in-up delay-1">
+        <div class="relative" style="height:260px;">
+          <iframe
+            title="Reeves Auto Detail Location — Auburn, WA"
+            src="https://maps.google.com/maps?q=6012+Elizabeth+Ave+SE,+Auburn,+WA+98092&output=embed&z=15"
+            width="100%"
+            height="260"
+            style="border:0; display:block; filter: grayscale(30%) contrast(1.1);"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <div class="p-4 flex items-center justify-between">
+          <span class="font-body-md text-body-md text-on-surface-variant text-sm">Auburn, WA 98092</span>
+          <a href="https://maps.google.com/?q=6012+Elizabeth+Ave+SE,Auburn+WA+98092"
+             target="_blank" rel="noopener"
+             class="font-label-bold text-label-bold text-primary hover:underline text-sm flex items-center gap-1">
+            Open in Maps
+            <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Serving area note -->
+      <div class="bg-surface-container border border-outline-variant p-6 fade-in-up delay-2">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings:'FILL' 1;">directions_car</span>
+          <span class="font-label-bold text-label-bold text-on-surface">Serving the South King County Area</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Auburn · Federal Way · Kent · Renton · Tacoma · Covington
+        </p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant py-16 px-6 md:px-12">
+  <div class="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="font-headline-md text-headline-md font-bold text-on-surface mb-3">REEVES AUTO DETAIL</div>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-4 max-w-xs">Auburn's premier owner-operated detailing shop.</p>
+      <div class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">location_on</span>
+          6012 Elizabeth Ave SE, Auburn WA 98092
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">call</span>
+          <a href="tel:2069496222" class="hover:text-primary transition-colors">(206) 949-6222</a>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings:'FILL' 1;">mail</span>
+          <a href="mailto:reevesautodetail@gmail.com" class="hover:text-primary transition-colors">reevesautodetail@gmail.com</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-label-bold text-label-bold text-on-surface mb-4 uppercase tracking-widest">Services</h4>
+      <ul class="space-y-2">
+        <li><a href="pricing.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Detailing Packages</a></li>
+        <li><a href="pricing.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Ceramic Coating</a></li>
+        <li><a href="pricing.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Paint Correction</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-label-bold text-label-bold text-on-surface mb-4 uppercase tracking-widest">Company</h4>
+      <ul class="space-y-2">
+        <li><a href="index.html#about" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">About Reeves</a></li>
+        <li><a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-secondary-fixed transition-colors">Home</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-divider mt-10 mb-6"></div>
+  <div class="max-w-[1280px] mx-auto">
+    <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+      © <span class="copyright-year">2026</span> Reeves Auto Detail. Licensed &amp; Insured. Auburn, WA.
+    </p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+  // Pre-select service from URL query param (e.g., from pricing page "Select Package" buttons)
+  (function () {
+    const params = new URLSearchParams(window.location.search);
+    const svc = params.get('service');
+    if (svc) {
+      const sel = document.getElementById('service');
+      if (sel) {
+        for (const opt of sel.options) {
+          if (opt.value.toLowerCase().includes(svc.toLowerCase().split('+')[0])) {
+            opt.selected = true;
+            break;
+          }
+        }
+      }
+    }
+  })();
+</script>
+</body>
+</html>
